@@ -1,0 +1,5 @@
+Airplane,A001,Boeing 747,800.00,200.00,5110.00,10000.0
+Car,C001,Honda,180.00,200.00,186.67
+CargoShip,CS001,Evergreen,150.00,200.00,200.00,false
+Bus,B001,Volvo Bus,100.00,200.00,230.00
+Truck,T001,AshokLeyland,100.00,200.00,225.00
